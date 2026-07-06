@@ -145,10 +145,7 @@ python
 vehicle_detection.py
 
 
-Example:
 
-python
-image_path = "path/to/your/image.png"
 
 
 ### Step 2: Run Vehicle Detection
